@@ -1,0 +1,14 @@
+{
+  "time_units": "days since the start of 19 May 2019 on the ship-log clock",
+  "rate_units": "kg CO2 per day, estimated gaseous flux across the seabed",
+  "observations": [
+    {"label": "Isis 372", "rate": 20.8, "reported_plusminus": 2.1},
+    {"label": "Isis 373", "rate": 61.1, "reported_plusminus": 2.3}
+  ],
+  "scenarios": {
+    "date_only_nominal": {"time_windows": [[0,1],[0,1]],"reported_error_multiplier": 0},
+    "date_only_sensitivity": {"time_windows": [[0,1],[0,1]],"reported_error_multiplier": 1},
+    "dive_log_nominal": {"time_windows": [[0,"31/72"],["757/1440","127/180"]],"reported_error_multiplier": 0},
+    "dive_log_sensitivity": {"time_windows": [[0,"31/72"],["757/1440","127/180"]],"reported_error_multiplier": 1}
+  }
+}
